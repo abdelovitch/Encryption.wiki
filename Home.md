@@ -1,6 +1,5 @@
 Block Ciphers types
  
-abdelovitch94 edited this page 3 weeks ago · [1 revision](https://github.com/abdelovitch/Encryption/wiki/Block-Ciphers-types/_history)
 ECB should not be used if encrypting more than one block of data with the same key.
 
 CBC, OFB and CFB are similar, however OFB/CFB is better because you only need encryption and not decryption, which can save code space.
